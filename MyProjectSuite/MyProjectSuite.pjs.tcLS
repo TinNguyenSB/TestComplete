@@ -21,7 +21,7 @@
 	<Node name="root">
 		<Node name="data">
 			<Node name="{24b6fa0b-0143-461a-9758-aeb9e9a9428b}">
-				<Prp name="default project" type="S" value="{60830089-5534-4A56-A873-58AD582DFFF5}"/>
+				<Prp name="default project" type="S" value="{C27AB1A7-702A-4E7C-99F9-F413A9CE2319}"/>
 			</Node>
 			<Node name="{60830089-5534-4a56-a873-58ad582dfff5}">
 				<Prp name="relpath" type="S" value="TestProject_Web\TestProject_Web.mds.tcLS"/>

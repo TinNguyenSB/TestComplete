@@ -35,19 +35,133 @@
 				<Node name="workspace">
 					<Node name="0">
 						<Node name="editor">
-							<Prp name="editor" type="S" value="{B40CE735-CC1A-426B-B0A8-0AA1C5303E89}"/>
-							<Prp name="focused" type="S" value="{E4463A28-4377-4285-96D3-E00101FC4FD8}"/>
+							<Node name="{531ace08-e68e-400b-9eb9-e24763725fd8}">
+								<Prp name="key" type="S" value="{5FC418CA-6A34-4913-9C21-E16A461EE542}"/>
+							</Node>
+							<Prp name="editor" type="S" value="{CB23295A-B808-483E-8E0E-A5F4365EED05}"/>
+							<Prp name="focused" type="S" value="{5FC418CA-6A34-4913-9C21-E16A461EE542}"/>
 						</Node>
-						<Prp name="edititem" type="S" value="{25C37806-ADF4-46DA-8ACE-9899FCA45EC6}"/>
+						<Prp name="edititem" type="S" value="{AA15A81B-A0EC-494E-A517-9A9E866F4792}"/>
 					</Node>
 					<Node name="1">
 						<Node name="editor">
 							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}">
-								<Prp name="key" type="S" value="{A7BC669D-D1D3-4D01-AEAB-81363757B962}"/>
+								<Prp name="key" type="S" value="{4B026990-7A4B-4707-A706-ABF281F1543D}"/>
+							</Node>
+							<Node name="{d0151f8e-51fe-49da-8534-008b9f1b7c45}">
+								<Prp name="col" type="I" value="80"/>
+								<Prp name="key" type="S" value="{2218A2F9-592E-4DA8-B614-E203A85FD50A}"/>
+								<Prp name="line" type="I" value="10"/>
+								<Prp name="sellength" type="I" value="0"/>
+								<Prp name="selstart" type="I" value="434"/>
+								<Prp name="windowchar" type="I" value="0"/>
+								<Prp name="windowline" type="I" value="0"/>
+							</Node>
+							<Prp name="editor" type="S" value="{6E2961C3-D288-42A9-BD5C-83CAAB7EA110}"/>
+							<Prp name="focused" type="S" value="{2218A2F9-592E-4DA8-B614-E203A85FD50A}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{31528491-CF69-4D58-A33B-24620DBB0957}"/>
+					</Node>
+					<Node name="10">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{9FE3C767-B0BE-428F-9C5C-14A55D2052FC}"/>
+							<Prp name="focused" type="S" value="{99B9786E-7F39-4775-9C76-895455458719}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{F078D5F0-03FC-4AB9-B695-58DC985A09AA}"/>
+					</Node>
+					<Node name="11">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{D23D5E84-8C58-4CC6-9F7B-BBBD6191AEDB}"/>
+							<Prp name="focused" type="S" value="{D3EA68BF-3A17-4641-865B-986ED5893CC5}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="TestProject-BDD\Scenarios\Description of the new feature1.feature"/>
+					</Node>
+					<Node name="12">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{F1C28A38-D7D6-47EF-B7E0-760E0BC21FFD}"/>
+							<Prp name="focused" type="S" value="{3B0E9D7B-A214-49B3-A824-8378D084C9D2}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{9FBDF1E9-1229-4C1C-BF65-0222FBD5F542}"/>
+					</Node>
+					<Node name="13">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{14510DDB-D4F6-4448-9CF1-7E53ACBEC8C9}"/>
+							<Prp name="focused" type="S" value="{D0D656FB-FDFE-4381-A8BA-5C022B161429}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{7B0D30AD-31B9-42CD-8181-D77E5046CE50}"/>
+					</Node>
+					<Node name="14">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{A42D070D-79CE-4536-9781-A6855AC4FC83}"/>
+							<Prp name="focused" type="S" value="{5188EE58-9BF3-434E-9993-4D4E7FAB1AA1}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{D9C2DFD7-DA5D-4BC8-B9E3-F750765BA638}"/>
+					</Node>
+					<Node name="15">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{54F8CBC4-1345-415B-A734-F992ED9F4C29}"/>
+							<Prp name="focused" type="S" value="{EEC46F8E-B555-4A84-90DE-375F29AEEC53}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{1E3D05AB-97D5-4D3A-9006-A28A9A65FF61}"/>
+					</Node>
+					<Node name="16">
+						<Node name="editor">
+							<Prp name="editor" type="S" value="{53D20D7F-939B-47FD-A9FF-F14231DBE311}"/>
+							<Prp name="focused" type="S" value="{0562A45F-0C1B-4FE2-B449-B250A2FAA1B3}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{FB7DA8AD-6094-41B6-935C-E1A1A8B6C2C5}"/>
+					</Node>
+					<Node name="2">
+						<Node name="editor">
+							<Node name="{93765269-c25d-4cd5-b6bf-5d7454869c93}">
+								<Prp name="key" type="S" value="{B8219619-55EF-4ABC-A2A5-D87C88DD44AD}"/>
+							</Node>
+							<Prp name="editor" type="S" value="{CD2433C6-478E-48B4-AC66-4F51220E2BF9}"/>
+							<Prp name="focused" type="S" value="{B8219619-55EF-4ABC-A2A5-D87C88DD44AD}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{47F619F0-9623-4C20-9251-ECFB98A9B806}"/>
+					</Node>
+					<Node name="3">
+						<Node name="editor">
+							<Node name="{6ad0a550-4d53-4c87-b52b-74f8d09ac0f4}">
+								<Prp name="key" type="S" value="{9329630B-1B98-46D5-B7E5-6969D8965FA0}"/>
+							</Node>
+							<Prp name="editor" type="S" value="{E0104874-8F1F-4076-A725-AB4B8643419E}"/>
+							<Prp name="focused" type="S" value="{9329630B-1B98-46D5-B7E5-6969D8965FA0}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{857115CE-8A00-4B1B-AA14-2F065015CF58}"/>
+					</Node>
+					<Node name="4">
+						<Node name="editor">
+							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}">
+								<Prp name="key" type="S" value="{1F94A910-1A22-488A-A4EC-BBBF794258D7}"/>
+							</Node>
+							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}">
+								<Node name="main">
+									<Prp name="height" type="I" value="150"/>
+									<Prp name="minimized" type="B" value="-1"/>
+								</Node>
+								<Node name="tables">
+									<Prp name="active" type="S" value=""/>
+								</Node>
+								<Node name="toolbox">
+									<Prp name="active" type="S" value=""/>
+								</Node>
+								<Prp name="key" type="S" value="{A6855AFC-6C64-4769-AF82-C9E8FBB243E4}"/>
+							</Node>
+							<Prp name="editor" type="S" value="{B078A703-7C43-43CE-AFDE-5254B0E41C3B}"/>
+							<Prp name="focused" type="S" value="{A6855AFC-6C64-4769-AF82-C9E8FBB243E4}"/>
+						</Node>
+						<Prp name="edititem" type="S" value="{D2DFDFCF-4E6C-4858-8F31-5588DE83AD62}"/>
+					</Node>
+					<Node name="5">
+						<Node name="editor">
+							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}">
+								<Prp name="key" type="S" value="{E6AD9791-227A-45C8-9B13-13AA0DB23F8D}"/>
 							</Node>
 							<Node name="{d0151f8e-51fe-49da-8534-008b9f1b7c45}">
 								<Prp name="col" type="I" value="1"/>
-								<Prp name="key" type="S" value="{B1E7312B-B325-4FB6-8DE5-331789832846}"/>
+								<Prp name="key" type="S" value="{663A18D9-CDAC-4869-A244-0D300FEA1086}"/>
 								<Prp name="line" type="I" value="18"/>
 								<Prp name="sellength" type="I" value="0"/>
 								<Prp name="selstart" type="I" value="914"/>
@@ -55,129 +169,43 @@
 								<Prp name="windowline" type="I" value="0"/>
 							</Node>
 							<Prp name="editor" type="S" value="{AF9C818B-8E30-4CD7-9D6B-84E398350FA7}"/>
-							<Prp name="focused" type="S" value="{B1E7312B-B325-4FB6-8DE5-331789832846}"/>
+							<Prp name="focused" type="S" value="{663A18D9-CDAC-4869-A244-0D300FEA1086}"/>
 						</Node>
 						<Prp name="edititem" type="S" value="{A6F49FB5-484E-4051-AF5F-6BBCB23C1B5A}"/>
 					</Node>
-					<Node name="10">
+					<Node name="6">
 						<Node name="editor">
-							<Node name="{531ace08-e68e-400b-9eb9-e24763725fd8}"/>
-							<Prp name="editor" type="S" value="{14510DDB-D4F6-4448-9CF1-7E53ACBEC8C9}"/>
-							<Prp name="focused" type="S" value="{527331D4-A386-40A1-9495-5F90AE768F5B}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{7B0D30AD-31B9-42CD-8181-D77E5046CE50}"/>
-					</Node>
-					<Node name="11">
-						<Node name="editor">
-							<Node name="{4f9540d5-d9ab-44cd-8dca-73f5f2e7a572}"/>
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}"/>
-							<Node name="{eb7c9d82-bc63-4167-ad95-a6b053bbda71}"/>
-							<Prp name="editor" type="S" value="{A42D070D-79CE-4536-9781-A6855AC4FC83}"/>
-							<Prp name="focused" type="S" value="{7A009985-7C5C-4462-ADD4-6A3AEBB33A97}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{D9C2DFD7-DA5D-4BC8-B9E3-F750765BA638}"/>
-					</Node>
-					<Node name="12">
-						<Node name="editor">
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{d0151f8e-51fe-49da-8534-008b9f1b7c45}"/>
-							<Prp name="editor" type="S" value="{54F8CBC4-1345-415B-A734-F992ED9F4C29}"/>
-							<Prp name="focused" type="S" value="{FF7B2074-52F3-41E4-AA89-9C4C368C44BC}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{1E3D05AB-97D5-4D3A-9006-A28A9A65FF61}"/>
-					</Node>
-					<Node name="13">
-						<Node name="editor">
-							<Node name="{4f9540d5-d9ab-44cd-8dca-73f5f2e7a572}"/>
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}"/>
-							<Node name="{eb7c9d82-bc63-4167-ad95-a6b053bbda71}"/>
-							<Prp name="editor" type="S" value="{53D20D7F-939B-47FD-A9FF-F14231DBE311}"/>
-							<Prp name="focused" type="S" value="{86156E65-2067-4229-8001-8D0B43461685}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{FB7DA8AD-6094-41B6-935C-E1A1A8B6C2C5}"/>
-					</Node>
-					<Node name="2">
-						<Node name="editor">
-							<Prp name="editor" type="S" value="{F5065E65-ABB4-4FB9-9D3A-BB6F8E5DB568}"/>
-							<Prp name="focused" type="S" value="{3E4F7454-26DC-4AF9-BA8C-9F7F550A1133}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{FF58126A-A3C0-4AE7-B74C-979DFA2D4971}"/>
-					</Node>
-					<Node name="3">
-						<Node name="editor">
-							<Node name="{18d21374-749a-4b12-9591-aeba7c5332a9}"/>
-							<Node name="{9185a4c3-0780-497d-b02d-ad3af4e9cf98}"/>
-							<Node name="{98f67204-5328-4e0e-99f5-6d1b1e6d4971}"/>
+							<Node name="{9185a4c3-0780-497d-b02d-ad3af4e9cf98}">
+								<Prp name="key" type="S" value="{FC6EC0A0-E3E0-4A19-A9C0-B8BA9E523B46}"/>
+							</Node>
 							<Prp name="editor" type="S" value="{71749630-DFA2-4E31-B8D8-17568BC8F4CC}"/>
-							<Prp name="focused" type="S" value="{96F4AECB-2F1D-4B07-B1C7-2E5798FF0DBD}"/>
+							<Prp name="focused" type="S" value="{FC6EC0A0-E3E0-4A19-A9C0-B8BA9E523B46}"/>
 						</Node>
 						<Prp name="edititem" type="S" value="{60830089-5534-4A56-A873-58AD582DFFF5}"/>
 					</Node>
-					<Node name="4">
+					<Node name="7">
 						<Node name="editor">
-							<Node name="{4f9540d5-d9ab-44cd-8dca-73f5f2e7a572}"/>
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}"/>
-							<Node name="{eb7c9d82-bc63-4167-ad95-a6b053bbda71}"/>
 							<Prp name="editor" type="S" value="{CFD9867A-EC04-4676-88DD-C0D907D93AE6}"/>
-							<Prp name="focused" type="S" value="{C9E1275C-6733-4FB3-AD8B-0440D6128004}"/>
+							<Prp name="focused" type="S" value="{0D2EB5DA-3768-43AB-AC4F-153493543147}"/>
 						</Node>
 						<Prp name="edititem" type="S" value="{C72325CB-EAC3-4AAD-BD71-A0B080C4350A}"/>
 					</Node>
-					<Node name="5">
+					<Node name="8">
 						<Node name="editor">
-							<Node name="{4f9540d5-d9ab-44cd-8dca-73f5f2e7a572}"/>
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}"/>
-							<Node name="{eb7c9d82-bc63-4167-ad95-a6b053bbda71}"/>
 							<Prp name="editor" type="S" value="{FEFF9184-759A-43E6-B05D-663F52B1B511}"/>
-							<Prp name="focused" type="S" value="{E60F4106-1CD8-4BA1-A468-FF6FF470070A}"/>
+							<Prp name="focused" type="S" value="{FDA5B5C1-9696-4531-AA32-F211685C445C}"/>
 						</Node>
 						<Prp name="edititem" type="S" value="{7D7F9353-1622-42E1-9D2B-DD353A41ABE9}"/>
 					</Node>
-					<Node name="6">
+					<Node name="9">
 						<Node name="editor">
-							<Node name="{4f9540d5-d9ab-44cd-8dca-73f5f2e7a572}"/>
-							<Node name="{8c45957c-f4b3-4dd7-9212-49cbd350f69f}"/>
-							<Node name="{90fe4d39-229d-4887-ac6f-07b02ce523fc}"/>
-							<Node name="{eb7c9d82-bc63-4167-ad95-a6b053bbda71}"/>
 							<Prp name="editor" type="S" value="{9ED7749D-8F36-40B7-8712-444DAA45CA59}"/>
-							<Prp name="focused" type="S" value="{09F8F592-CF02-4C03-8332-A70883E2F7E3}"/>
+							<Prp name="focused" type="S" value="{6AFE9E1E-2B44-44B7-A96A-E1DD98E451CB}"/>
 						</Node>
 						<Prp name="edititem" type="S" value="{DB59E5E7-B47D-4539-A91A-5046A3B58824}"/>
 					</Node>
-					<Node name="7">
-						<Node name="editor">
-							<Node name="{18d21374-749a-4b12-9591-aeba7c5332a9}"/>
-							<Node name="{9185a4c3-0780-497d-b02d-ad3af4e9cf98}"/>
-							<Node name="{f8a33ae1-4de7-4d58-b41e-fe35fd36deba}"/>
-							<Prp name="editor" type="S" value="{9FE3C767-B0BE-428F-9C5C-14A55D2052FC}"/>
-							<Prp name="focused" type="S" value="{21CD189B-7569-4681-9FD6-AD24E1D541DE}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{F078D5F0-03FC-4AB9-B695-58DC985A09AA}"/>
-					</Node>
-					<Node name="8">
-						<Node name="editor">
-							<Node name="{a72a71ba-f211-4a81-a710-5ec9d09030e3}"/>
-							<Prp name="editor" type="S" value="{D23D5E84-8C58-4CC6-9F7B-BBBD6191AEDB}"/>
-							<Prp name="focused" type="S" value="{2E7E3584-37DD-4CAE-AC87-F8F9DAAFC942}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="TestProject-BDD\Scenarios\Description of the new feature1.feature"/>
-					</Node>
-					<Node name="9">
-						<Node name="editor">
-							<Node name="{531ace08-e68e-400b-9eb9-e24763725fd8}">
-								<Prp name="key" type="S" value="{159BB912-9C52-4FCA-9233-B07690D65F7C}"/>
-							</Node>
-							<Prp name="editor" type="S" value="{F1C28A38-D7D6-47EF-B7E0-760E0BC21FFD}"/>
-							<Prp name="focused" type="S" value="{159BB912-9C52-4FCA-9233-B07690D65F7C}"/>
-						</Node>
-						<Prp name="edititem" type="S" value="{9FBDF1E9-1229-4C1C-BF65-0222FBD5F542}"/>
-					</Node>
-					<Prp name="docking" type="H" value="617162696E00000001000000F30B00007801730C74F177F6E666800229202DC1C6C090C50C13C147AF82EABBE3FDECBD7BEB47E7C59DD7AF94BE91E5642C044A804CD0E75EE321B2F1997F8BD2F98F7E9F9C0D331819182603C51BD819181E635AC182CF3290DC7F28380434E704163E5EFD0920593E205E0B620081E9739E2D5267B29D36ACE05A78D4C0AE13E4BAAD40710CD771010583194A1812198A80A40243009095CE900A14A5838B81B66C07621030985652B8E8BEA1DF8E1BE261DD27BE9CC1E9607EA0E210A0038B81CE0D003A3A9F210BC84B06F2E219C281AC24A03C7D9C0E0A4F10483FFE78FEBE0DFD4E73624496C62A04FDC1E9745004F93254A2393B98A1942113E87CFA85F97DB0B319186EF3068A7CBBE2E132E7635DF09A7D274EE274B83250433481508F05261E5D207665A800C74729D04B99C0D8C90327AA1C063D30A457DC1C847AB1BB71CE7A83BEEB3E73B35B1ECF30E55F8ED38B22400DC1C06454047474013831C112593C8333304F14033D15CF600084864095F44960B078B2E83AF4F1DAF5F7EEDB1F94F1711F92FF8BD313F8E24997C189C1050807573C5D87C6534B9CEDA5889E633EF3AB77EF4D9CB8EE364E2FCA0335B800E3A21829AE60C92C9F210D98D84A183280F20AC08497CA500EA4D380742250B41418B7A903107BA9716C5FB7ACDEE93FD76A777E5FECD60C9C5E03C51E72125480E73805061F604E4A077A261A45453C5C052C91D23797ED86C6DEDC92EBF3CCFAB73BB40BB9F8AE723D1589D38B82400DDEC0F80B01E6255CF9CB14A8863EF96B33D4F9F5BC9782674FFEEBBEF2FF4727C3DB8F05713A9F17A80197B3E9572CC0EA9D23A77F84B80A473B2E37F939E9ED7C1F4D9CCE06D53B4EE0AAB21C5C8E1531780073441E430A430E304714D13DBC79D975979CAB34739DDEB8AC35EAC89F669C0EC717DEC67473362C95B74CFCFF6F56E933E70DB169F6411BB7E24E26C4A47213BA3BBFAAEDE6799637656E1D770FDC64BF69F50C67A813E37C23BA391F6811F10000AFD7456F"/>
-					<Prp name="editorscount" type="I" value="14"/>
+					<Prp name="docking" type="H" value="617162696E00000001000000240E00007801730C74F177F6E666800229205DC2C6C090C50C13C147DFE685C8DEF17EF6DEBDF5A3F3E2CEEB574ADFC872322E024A804CD0E75EE321B2F1997F8BD2F98F7E9F9C0D791819182603C51BD819181E635AC182CF3290DC7F28380434E704163E5EFD0920594120DE0E620081C1B492C245F70DFD76DC100FEB3EF1E50CC8755B81E218AEE3070A8630A4321433943004301431E433640179C9405E3C433890950494A783DB81B6809C0702E9C71FCFDFB7A1DF694E8CC8D25885A03F389DCE0754ECCB5089E6EC608652864CA0F35381B2F471F87D90AB81E0366FA0C8B72B1E2E733ED605AFD977E2244E872B0315471308F5580605065D207665A800C74729D04B99C0D8C9038A0530E430E88121BDBC7810EC410686EEC639EB0DFAAEFBCCCD6E793CC3947F394E2F8A00350403935111D0D105E0C4044B64F10CCE0C89C0E4960A4C600640680854499F785A0CF5C4E144CDBC8E4B2B9DF6C6349F5A5DB75000A72758811A4281210E4A4EF473262C391D335639DBE7BEC5634D9A7FA0129FF64F9CCE042527E4B05680272D05061F60924907269968248FC4C0E50D1940C9CC9C419FCEC9692D34264A3C041EC8F797392C575DEDDDE6EC380FA717B9801A600928952185C11198A80A8089885E49071627519ACAA73976D879F4F12DFD6216F79615A7832159DC0B98CAF318B28109280FE8585D70CA07E5865260BE4805F2438022BAC0A465008C032306530663707CC0B23D7DB3382C77302FAFD8E05C73CE79FDBDA0900D4F64AC717A11943B607142FFDC61D175E8E3B5EBEFDDB73F28E3E33E24FF17A73321310173286A15A7CBE0C4E0028483ABB0BD0ECD1D2D71B697227A8EF9CCAFDEBD3771E2BADB38BD280FD4E0024C50C548052EACAEC867480366F112860CA0BC023019A6329403E934209D084F88F48BBDDD50AFCD2DB93ECFAC7FBB43BB908BEF2AD7539138BD2608D4E00DF45C08B0B680C5217A0D620A54439F1A6433D4F9F5BC9782674FFEEBBEF2FF4727C3DB8F05713A1FD488C4E56CFA853AAC6575E4F48F1057E168C7E5263F27BD9DEFA389D3D9A0969513B831580EAEA98B183C80C9250F58F0E600134E11DDC39B975D77C9B94A33D7E98DCB5AA38EFC69C6E9707CE16D4C3767C35279CBC4FFFF66953E73DE109B661FB4712BEE64424C2A37A1BBF3ABDA6E9E677953E6D671F7C04DF69B56CF70863A31CE37A29BF381FD2FE20100753FA592"/>
+					<Prp name="editorscount" type="I" value="17"/>
 					<Prp name="enabled" type="B" value="-1"/>
 				</Node>
 			</Node>
@@ -239,7 +267,16 @@
 						<Prp name="collapsed" type="B" value="0"/>
 						<Prp name="top" type="I" value="0"/>
 					</Node>
-					<Node name="{31528491-cf69-4d58-a33b-24620dbb0957}"/>
+					<Node name="{31528491-cf69-4d58-a33b-24620dbb0957}">
+						<Node name="0">
+							<Prp name="bottom" type="I" value="13"/>
+							<Prp name="collapsed" type="B" value="0"/>
+							<Prp name="top" type="I" value="0"/>
+						</Node>
+						<Prp name="bottom" type="I" value="13"/>
+						<Prp name="collapsed" type="B" value="0"/>
+						<Prp name="top" type="I" value="0"/>
+					</Node>
 					<Node name="{4045d95a-31b4-4b7c-ad27-fb41731f25c1}">
 						<Prp name="bottom" type="I" value="11"/>
 						<Prp name="collapsed" type="B" value="0"/>
@@ -250,7 +287,11 @@
 						<Prp name="collapsed" type="B" value="0"/>
 						<Prp name="top" type="I" value="0"/>
 					</Node>
-					<Node name="{7bef99ff-7189-45bc-9929-85bec0550cd2}"/>
+					<Node name="{7bef99ff-7189-45bc-9929-85bec0550cd2}">
+						<Prp name="bottom" type="I" value="11"/>
+						<Prp name="collapsed" type="B" value="0"/>
+						<Prp name="top" type="I" value="0"/>
+					</Node>
 					<Node name="{9bf76862-8a48-4ee9-8a10-908660aebee2}"/>
 					<Node name="{a6f49fb5-484e-4051-af5f-6bbcb23c1b5a}">
 						<Node name="0">
