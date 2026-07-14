@@ -29,6 +29,9 @@
 			<Node name="{a6bd323e-9ba3-46e3-842a-d0c962d919a7}">
 				<Prp name="relpath" type="S" value="TestProject-BDD\TestProject-BDD.mds.tcLS"/>
 			</Node>
+			<Node name="{c27ab1a7-702a-4e7c-99f9-f413a9ce2319}">
+				<Prp name="relpath" type="S" value="Jenkins-Capture-TC-107253\Jenkins-Capture-TC-107253.mds.tcLS"/>
+			</Node>
 			<Node name="logs">
 				<Prp name="key" type="S" value="{A8F03303-3994-4FD6-ADA1-BC5C28E1E840}"/>
 				<Prp name="relpath" type="S" value="Log"/>

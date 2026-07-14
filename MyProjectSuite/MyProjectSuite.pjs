@@ -3,11 +3,13 @@
 	<children>
 		<child name="TestProject_Web" key="{60830089-5534-4A56-A873-58AD582DFFF5}" path="TestProject_Web\TestProject_Web.mds" />
 		<child name="TestProject-BDD" key="{A6BD323E-9BA3-46E3-842A-D0C962D919A7}" path="TestProject-BDD\TestProject-BDD.mds" />
+		<child name="Jenkins-Capture-TC-107253" key="{C27AB1A7-702A-4E7C-99F9-F413A9CE2319}" path="Jenkins-Capture-TC-107253\Jenkins-Capture-TC-107253.mds" />
 	</children>
 	<testItems key="{E68A5C31-5C69-4E26-839C-4799C58E07FE}">
 		<children>
 			<testItem key="{60830089-5534-4A56-A873-58AD582DFFF5}" enabled="True" timeout="0" stopOnError="True" description="" />
 			<testItem key="{A6BD323E-9BA3-46E3-842A-D0C962D919A7}" enabled="True" timeout="0" stopOnError="True" description="" />
+			<testItem key="{C27AB1A7-702A-4E7C-99F9-F413A9CE2319}" enabled="True" timeout="0" stopOnError="True" description="" />
 		</children>
 	</testItems>
 	<variables key="{74B39613-5FDC-40D6-B17C-35AF1A0536D3}" />
