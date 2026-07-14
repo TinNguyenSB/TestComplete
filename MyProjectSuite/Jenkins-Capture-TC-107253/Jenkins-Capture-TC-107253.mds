@@ -8,7 +8,13 @@
 	</children>
 	<config language="{7D0FC31C-B0A7-4F4F-B5AF-1F16370169CB}" />
 	<testItems key="{AA15A81B-A0EC-494E-A517-9A9E866F4792}" version="14">
-		<children />
+		<children>
+			<testItem name="Test1" key="{77BAFDD2-E6FB-4AC3-A36D-0C787A0A9B12}" group="False" parallel="False" enabled="True" load="False" testMoniker="{31528491-CF69-4D58-A33B-24620DBB0957}Test1" count="1" timeout="0" stopOnError="3" stopOnException="2" description="" tmsData="" testCase="True" lnID="{00000000-0000-0000-0000-000000000000}">
+				<testParameters />
+				<environments activeCloud="SWT" />
+				<children />
+			</testItem>
+		</children>
 	</testItems>
 	<variables key="{3A8F8EA6-25A6-4F3A-B049-816B4AF94577}" />
 	<settings key="{F187D5A5-A8EC-425E-A89D-959A3B4F2A5E}">
