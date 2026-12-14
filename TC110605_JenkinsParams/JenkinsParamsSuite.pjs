@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Root signature="{24B6FA0B-0143-461A-9758-AEB9E9A9428B}" version="15.0" key="{281B5C95-565A-5D98-AFDA-048D3C177983}">
+	<children>
+		<child name="JenkinsParams" key="{4FDC9A9A-C46A-52F5-AA88-454EE5DC5381}" path="JenkinsParams\JenkinsParams.mds" />
+	</children>
+	<testItems key="{53A3B526-4582-58FA-B5DB-ADC8C20B9299}">
+		<children>
+			<testItem key="{4FDC9A9A-C46A-52F5-AA88-454EE5DC5381}" enabled="True" timeout="0" stopOnError="False" description="" />
+		</children>
+	</testItems>
+	<variables key="{FADAB91C-094E-510A-8257-24B3B09BD1CD}" />
+	<analysis key="{CDB887A5-7C21-5F50-A1EC-F5A1F913B05C}" />
+	<scc key="{00000000-0000-0000-0000-000000000000}" name="">
+		<data />
+	</scc>
+</Root>
